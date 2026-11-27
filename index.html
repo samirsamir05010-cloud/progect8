@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Manager</title>
+</head>
+<body>
+
+    <h1>Student Manager</h1>
+    <p>Управление успеваемостью студентов</p>
+
+    <div id="students">
+        <h2 id="studentCount">0</h2>
+        <p>Всего студентов</p>
+    </div>
+
+    <div id="ball">
+        <h2 id="ballNumber">0.0</h2>
+        <p>Средний балл</p>
+    </div>
+
+    <h2>Добавить студента</h2>
+
+    <input type="text" id="StudentInput" placeholder="Имя студента">
+
+    <input type="number" id="ballInput" placeholder="Балл">
+
+    <button id="add">Добавить</button>
+
+    <h2>Поиск по имени</h2>
+
+    <input type="text" id="search" placeholder="Поиск">
+
+    <h2>Сортировка</h2>
+
+    <select id="sort">
+        <option value="default">По добавлению</option>
+        <option value="high">Высокие баллы</option>
+        <option value="low">Низкие баллы</option>
+    </select>
+
+    <h2>Список студентов</h2>
+
+    <div id="divStudent"></div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
